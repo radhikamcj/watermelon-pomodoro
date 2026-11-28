@@ -1,6 +1,6 @@
 # 🍉 Watermelon Pomodoro
 
-A tiny, hand-drawn pomodoro timer for macOS widget.
+A tiny, hand-drawn pomodoro timer widget for macOS.
 
 <img src="docs/screenshot.png" width="360" alt="Watermelon Pomodoro widget">
 
